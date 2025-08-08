@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Supersale en Casa Franchi!</title>
+    <!-- Incluye el framework de CSS de Tailwind para un diseño rápido y responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Incluye la librería de iconos Font Awesome para mejores logos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" xintegrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/208v5u56/xWl5VzX7zI5j5d1h552b552b5757l0z5x5a9a5a5d1z2222z..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        /* Define los colores de la marca para un uso más fácil */
+        :root {
+            --color-primary: #1D2E5C; /* Azul oscuro */
+            --color-secondary: #C70039; /* Rojo */
+            --color-bg: #F5F5DC; /* Crema / Beige claro */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-bg);
+        }
+        .text-primary { color: var(--color-primary); }
+        .bg-primary { background-color: var(--color-primary); }
+        .text-secondary { color: var(--color-secondary); }
+        .border-secondary { border-color: var(--color-secondary); }
+    </style>
+</head>
+<body class="text-primary">
+
+    <!-- Sección principal del anuncio -->
+    <main class="container mx-auto px-4 py-8 md:py-16">
+        
+        <!-- Tarjeta del Supersale -->
+        <div class="bg-white p-6 md:p-12 rounded-xl shadow-2xl max-w-2xl mx-auto text-center border-4 border-secondary transform transition-all duration-300 hover:scale-105">
+
+            <!-- Título del evento -->
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight text-primary mb-4">
+                ¡SUPERSALE!
+            </h1>
+
+            <!-- Mensaje principal -->
+            <p class="text-xl sm:text-2xl font-bold text-secondary mb-8 animate-pulse">
+                SÁBADO IMPERDIBLE EN CASA FRANCHI
+            </p>
+
+            <!-- Detalles del evento en un formato de lista, diseñado para apilarse en móviles -->
+            <div class="bg-primary text-white p-6 md:p-8 rounded-lg shadow-inner mb-8">
+                <div class="flex flex-col sm:flex-row justify-around items-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <!-- Horario -->
+                    <div class="flex items-center space-x-2">
+                        <!-- Icono de reloj de Font Awesome -->
+                        <i class="fa-solid fa-clock text-secondary text-2xl"></i>
+                        <span class="text-lg font-semibold">8HS A 13HS</span>
+                    </div>
+                    <!-- Ubicación con enlace a Google Maps -->
+                    <div class="flex items-center space-x-2">
+                        <!-- Icono de ubicación de Font Awesome -->
+                        <i class="fa-solid fa-location-dot text-secondary text-2xl"></i>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Camino+General+Belgrano+3475" target="_blank" class="text-lg font-semibold text-white hover:text-secondary transition-colors duration-300">Camino General Belgrano 3475</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Iconos y llamadas a la acción con enlaces directos -->
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <!-- WhatsApp -->
+                <a href="https://wa.me/5491127243986" target="_blank" class="flex items-center space-x-2 text-primary hover:text-secondary transition-colors duration-300 font-bold text-lg">
+                    <!-- Icono de WhatsApp de Font Awesome -->
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>11 2724 3986</span>
+                </a>
+                
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/franchitools" target="_blank" class="flex items-center space-x-2 text-primary hover:text-secondary transition-colors duration-300 font-bold text-lg">
+                    <!-- Icono de Instagram de Font Awesome -->
+                    <i class="fa-brands fa-instagram text-2xl"></i>
+                    <span>@franchitools</span>
+                </a>
+            </div>
+            
+        </div>
+    </main>
+
+    <!-- Pie de página (Footer) -->
+    <footer class="bg-primary text-white text-center py-4 mt-8">
+        <p>&copy; 2024 Casa Franchi. ¡Te esperamos!</p>
+    </footer>
+
+</body>
+</html>
